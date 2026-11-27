@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SPEED NEST SHOP</title>
+<style>
+body{margin:0;font-family:Arial;background:#f4f4f4}
+header{background:#111;color:#fff;padding:20px;text-align:center}
+header h1{margin:0;font-size:28px;letter-spacing:2px}
+header p{color:#ffc107;margin:5px}
+.hero{background:#ffc107;padding:30px 15px;text-align:center}
+.hero h2{margin:0;font-size:24px}
+.hero p{margin:10px 0}
+.btn{background:#111;color:#fff;padding:12px 25px;border-radius:25px;display:inline-block;text-decoration:none;font-weight:bold}
+.products{display:grid;grid-template-columns:1fr 1fr;gap:15px;padding:15px}
+.card{background:#fff;border-radius:15px;padding:15px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.1)}
+.card img{width:100%;border-radius:10px}
+.card h3{margin:10px 0 5px}
+.price{color:#e91e63;font-weight:bold;font-size:18px}
+.order{background:#25D366;color:#fff;border:none;padding:10px 15px;border-radius:20px;width:100%;font-weight:bold;margin-top:10px}
+footer{background:#111;color:#fff;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+<header><h1>SPEED NEST SHOP</h1><p>Fast Delivery | Best Price | Trusted Shop</p></header>
+<div class="hero"><h2>🔥 New Collection Available</h2><p>Order Now - Cash on Delivery All Bangladesh</p><a class="btn" href="#products">Shop Now</a></div>
+<div class="products" id="products">
+<div class="card"><img src="https://via.placeholder.com/300"><h3>Stylish T-Shirt</h3><p>Premium Quality</p><div class="price">৳499</div><button class="order" onclick="order('Stylish T-Shirt - 499')">Order on WhatsApp</button></div>
+<div class="card"><img src="https://via.placeholder.com/300"><h3>Smart Watch</h3><p>Best Selling</p><div class="price">৳1299</div><button class="order" onclick="order('Smart Watch - 1299')">Order on WhatsApp</button></div>
+<div class="card"><img src="https://via.placeholder.com/300"><h3>Headphone</h3><p>High Bass Sound</p><div class="price">৳899</div><button class="order" onclick="order('Headphone - 899')">Order on WhatsApp</button></div>
+<div class="card"><img src="https://via.placeholder.com/300"><h3>Sneakers</h3><p>Comfortable</p><div class="price">৳1599</div><button class="order" onclick="order('Sneakers - 1599')">Order on WhatsApp</button></div>
+</div>
+<footer><h3>SPEED NEST SHOP</h3><p>WhatsApp: 01700000000<br>Delivery: All Bangladesh</p></footer>
+<script>
+function order(p){window.open("https://wa.me/8801700000000?text=I want to order: "+encodeURIComponent(p))}
+</script>
+</body>
+</html>
